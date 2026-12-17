@@ -201,7 +201,7 @@ iAP2 handshake and NMEA ACK only confirm that sentences were delivered to the lo
 </details>
 
 <details>
-<summary><strong>3. Why does default Apple Maps display "Amap (高德地图)" in Mainland China?</strong></summary>
+<summary><strong>3. Why does the default Apple Maps display "Amap (高德地图)" in Mainland China?</strong></summary>
 
 Due to Mainland China mapping regulations, native iOS `MapKit` automatically renders Amap basemaps there. For pure international WGS-84 tiles without Amap branding, switch to **Global Street (Esri) / OpenStreetMap / Global Satellite** via the map layer button or **Settings** (no API key required).
 </details>
